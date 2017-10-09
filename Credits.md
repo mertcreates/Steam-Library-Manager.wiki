@@ -6,6 +6,8 @@
 *Below this line is ordered alphabetically.*
 - [Ceriaz](https://steamcommunity.com/id/ceriaz)
     - SLM knows how to deal with .vdf files better now!
+- [Justin](http://steamcommunity.com/id/Zero_Starlight)
+    - Fixed a very crucial bug with Task Manager thanks to him.
 - [MageMaster](https://steamcommunity.com/profiles/76561197998719155)
     - No more disappearing tiles!
 - [RemiGC](https://github.com/RemiGC)
