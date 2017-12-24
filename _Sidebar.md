@@ -1,6 +1,7 @@
 Getting Started
 * [[Wiki Home|Home]]
 * [[Installing SLM|Installation]]
+* [[Using SLM|Using SLM]]
 * [[Configuring SLM|Configuration]]
 * [[Credits|Credits]]
 * [[License|License]]
