@@ -3,9 +3,10 @@ Getting Started
 * [[Installing SLM|Installation]]
 * [[Using SLM|Using SLM]]
 * [[Configuring SLM|Configuration]]
-* [[Credits|Credits]]
-* [[License|License]]
-* [[Contact|Contact]]
+* [[Credits]]
+* [[License]]
+* [[Donations]]
+* [[Contact]]
 
 Understanding SLM
 * [[Understanding Folder Structure|UnderstandingFolders]]
