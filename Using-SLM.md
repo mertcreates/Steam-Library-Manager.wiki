@@ -17,7 +17,7 @@ User may make a search in current selected library by application id or applicat
 ![](https://raw.githubusercontent.com/RevoLand/Steam-Library-Manager/master/Extras/Screenshots/Wiki/TaskManagerTab.png)
 
 ### 1) Current Tasked Items
-Every tasked job will be traceable from here. Before anything shows up in there, user must task a job from [Application Panel](#Application-Panel). User may set different settings per task. Double clicking any task will open the application's installation directory in file explorer.
+Every tasked job will be traceable from here. Before anything shows up in there, user must task a job from Application Panel. User may set different settings per task. Double clicking any task will open the application's installation directory in file explorer.
 
 ### 2) Task Manager Buttons
 Used to control Task Manager. User may remove tasks with "COMPLETED" text on them via "Clear Completed Tasks" button.
@@ -44,7 +44,7 @@ Important Note: Please do not use "Refresh List" while Task Manager is active (m
 ### General Settings
 **Game sorting method:** 
 
-Used to determine how to list applications in [Application Panel](#Application-Panel).
+Used to determine how to list applications in Application Panel.
 
 **Game size calculation method:** 
 
@@ -68,7 +68,7 @@ Opens the /Logs/ folder, if exists.
 
 **Clear Header Image Cache**
 
-Clears the /.slmcache/ folder, if exists. Which is used to store the header images of applications to show under [Application Panel](#Application-Panel).
+Clears the /.slmcache/ folder, if exists. Which is used to store the header images of applications to show under Application Panel.
 
 **Include search results**
 
