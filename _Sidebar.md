@@ -3,10 +3,6 @@ Getting Started
 * [[Installing SLM]]
 * [[Using SLM]]
 * [[Configuring SLM]]
-* [[Credits]]
-* [[License]]
-* [[Donations]]
-* [[Contact]]
 
 Understanding SLM
 * [[Understanding Folder Structure|UnderstandingFolders]]
@@ -18,3 +14,9 @@ FAQ
 * [[Where can i get SLM from?|FAQ#where-can-i-get-slm-from-do-i-have-to-compile-it-myself]]
 * [[Do i have to pay for SLM?|FAQ#do-i-have-to-pay-for-slm]]
 * [[Can SLM contain a bug?|FAQ#can-slm-contain-a-bug]]
+
+General
+* [[Credits]]
+* [[License]]
+* [[Donations]]
+* [[Contact]]
