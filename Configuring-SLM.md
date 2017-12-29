@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/RevoLand/Steam-Library-Manager/master/Extras/Screenshots/Wiki/SettingsTab.png)
+![](https://raw.githubusercontent.com/RevoLand/Steam-Library-Manager/master/Extras/Screenshots/SettingsTab.png)
 
 ### General Settings
 **Game sorting method:** 
