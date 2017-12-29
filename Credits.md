@@ -6,12 +6,17 @@
 *Below this line is ordered alphabetically.*
 - [Ceriaz](https://steamcommunity.com/id/ceriaz)
     - SLM knows how to deal with .vdf files better now!
+- [dewthefifth](https://github.com/dewthefifth)
+    - SLM can task applications for deletion now!
 - [Justin](http://steamcommunity.com/id/Zero_Starlight)
     - Fixed a very crucial bug with Task Manager thanks to him.
 - [MageMaster](https://steamcommunity.com/profiles/76561197998719155)
     - No more disappearing tiles!
+- [rbuskirk](https://github.com/rbuskirk)
 - [RemiGC](https://github.com/RemiGC)
     - So i know the existence of Path.Combine!
+- [WalrusInAnus](https://github.com/WalrusInAnus)
+    - Fixed a crash happens on startup
 - [white_ghost](https://steamcommunity.com/profiles/76561197991469081)
     - SLM knows how to deal with custom app names because of him!
 - *And everyone else who downloaded & using SLM!*
