@@ -1,6 +1,6 @@
 # Using SLM
 ## Library Tab
-![](https://raw.githubusercontent.com/RevoLand/Steam-Library-Manager/master/Extras/Screenshots/LibraryTab.png)
+![](https://raw.githubusercontent.com/RevoLand/Steam-Library-Manager/master/Extras/Screenshots/Wiki/LibraryTab.png)
 ### 1) Library Panel
 Library Panel is used to list Steam and SLM libraries set by user. Double clicking any item will open the library in file explorer.
 
@@ -14,7 +14,7 @@ Dropping a folder to this area will create a Steam or SLM library, depends on wh
 User may make a search in current selected library by application id or application name.
 
 ## Task Manager Tab
-![](https://raw.githubusercontent.com/RevoLand/Steam-Library-Manager/master/Extras/Screenshots/TaskManagerTab.png)
+![](https://raw.githubusercontent.com/RevoLand/Steam-Library-Manager/master/Extras/Screenshots/Wiki/TaskManagerTab.png)
 
 ### 1) Current Tasked Items
 Every tasked job will be traceable from here. Before anything shows up in there, user must task a job from [Application Panel](#2-application-panel). User may set different settings per task. Double clicking any task will open the application's installation directory in file explorer.
@@ -28,7 +28,7 @@ Used to control [Task Manager](#task-manager-tab). User may remove tasks with "C
 Task Manager will report the current status through there.
 
 ## Library Cleaner Tab
-![](https://raw.githubusercontent.com/RevoLand/Steam-Library-Manager/master/Extras/Screenshots/LibraryCleanerTab.png)
+![](https://raw.githubusercontent.com/RevoLand/Steam-Library-Manager/master/Extras/Screenshots/Wiki/LibraryCleanerTab.png)
 
 ### 1) Library Cleaner Panel
 Junks found by SLM will be listed in there. User may manually remove the listed item from context menu *(right click menu)*. Double clicking any item will open the directory in file explorer.
