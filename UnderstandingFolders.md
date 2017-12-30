@@ -26,9 +26,8 @@
 
 ### Steam Library Manager Folder Structure (After v1.5)
 - `SLM Library/`
-  - [`Steam/`](#steam-folder-structure)
-    - `SteamApps/`
-      - `<AppID>.zip`
+  - [`SteamApps/`](#steam-folder-structure)
+    - `<AppID>.zip`
 
 ### Steam Library Manager Folder Structure (Before v1.5)
 - [`SLM Library/`](#steam-folder-structure)
