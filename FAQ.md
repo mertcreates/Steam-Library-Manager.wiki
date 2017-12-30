@@ -1,13 +1,3 @@
-**Table of Contents**
-- [What is SLM used for?](#what-is-slm-used-for)
-- [What SLM can do for me?](#what-slm-can-do-for-me)
-- [Where can i get SLM from?](#where-can-i-get-slm-from-do-i-have-to-compile-it-myself)
-- [Do i have to pay for SLM?](#do-i-have-to-pay-for-slm)
-- [Can SLM contain a bug?](#can-slm-contain-a-bug)
-- [I have a different question!](#i-have-a-different-question)
-
-FAQ
-===================
 ### What is SLM used for?
 SLM is a tool created to help you with managing Steam libraries. SLM lets you easily copy, move or backup your games between Steam and SLM (backup) libraries.
 
@@ -29,7 +19,3 @@ Yes *(but it shouldn't!)*, SLM might give hiccups at some point. If you contact 
 Luckily Task Manager *(which is used to move apps between libraries)* is running on a different thread. If any kind of exception happens during app movement, your old files won't be removed no matter what you've picked as option. Unlike [*Humans*](http://www.imdb.com/title/tt4122068/) or [*Westworld*](http://www.imdb.com/title/tt0475784/), SLM ***does not*** have any kind of AI to take control over and remove your files.
 
 Short of it no matter what your files should be safe. Just contact me out *(highly appreciated)* with the exception you have received and should be fixed asap!
-
-
-### I have a different question!
-Sure, just contact me over [Steam](https://steamcommunity.com/id/RevoLand/), [Reddit](https://www.reddit.com/user/RevoLand/) or Skype *(revolutionland)* and i will respond to your question asap.
