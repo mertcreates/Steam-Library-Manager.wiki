@@ -28,6 +28,7 @@
 - `SLM Library/`
   - [`SteamApps/`](#steam-folder-structure)
     - `<AppID>.zip`
+  - `SteamBackups/`
 
 ### Steam Library Manager Folder Structure (Before v1.5)
 - [`SLM Library/`](#steam-folder-structure)
