@@ -24,13 +24,13 @@
         - `appworkshop_<AppID>.acf`
       - `appmanifest_<AppID>.acf`
 
-### Steam Library Manager Folder Structure (After v1.5)
+### Steam Library Manager Folder Structure (Since v1.5)
 - `SLM Library/`
   - [`SteamApps/`](#steam-folder-structure)
     - `<AppID>.zip`
   - `SteamBackups/`
-
-### Steam Library Manager Folder Structure (Before v1.5)
-- [`SLM Library/`](#steam-folder-structure)
-    - `SteamApps/`
-      - `<AppID>.zip`
+    - `<Steam generated backup folder>/`
+      - `Disk_<Number>/`
+        - `<Number>_depotcache_<Number>.csd`
+        - `<Number>_depotcache_<Number>.csm`
+        - `sku.sis`
