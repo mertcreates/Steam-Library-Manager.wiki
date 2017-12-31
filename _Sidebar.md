@@ -3,7 +3,7 @@ Getting Started
 * [[Installing SLM]]
 * [[Using SLM]]
 * [[Configuring SLM]]
-* [[How to create SLM library|CreatingSLMLibrary]]
+* [[How to create SLM library|How to create SLM library]]
 
 Understanding SLM
 * [[Understanding Folder Structure|UnderstandingFolders]]
