@@ -19,5 +19,5 @@ FAQ
 General
 * [[Credits]]
 * [[License]]
-* [[Donations]]
+* [[Donations|https://www.patreon.com/revoland]]
 * [[Contact]]
