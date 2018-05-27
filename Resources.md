@@ -5,3 +5,4 @@ Starting from v1.5, SLM will have these resources pre-compiled to help with deve
   * [Costura](https://github.com/Fody/Costura)
 * [GongSolutions.WPF.DragDrop](https://github.com/punker76/gong-wpf-dragdrop) - License: [BSD 3-clause!](https://github.com/punker76/gong-wpf-dragdrop/blob/master/LICENSE)
 * [ColorPickerLib](https://github.com/Dirkster99/ColorPickerLib)
+* [NLog](https://github.com/NLog/NLog)
