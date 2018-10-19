@@ -20,5 +20,5 @@ General
 * [[Credits]]
 * [[Discord group|https://discordapp.com/invite/Rwvs9Ng]]
 * [[License]]
-* [[Donations (Patreon)|https://www.patreon.com/revoland]]
+* [[Donations (Paypal & Patreon)|Donations]]
 * [[Contact]]
