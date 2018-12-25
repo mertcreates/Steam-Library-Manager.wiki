@@ -9,7 +9,7 @@ SLM also supports a few things in context menu of apps like '*Subscribed Worksho
 ### Where can i get SLM from? Do i have to compile it myself?
 You can get the compiled binaries under [*releases*](https://github.com/RevoLand/Steam-Library-Manager/releases) section of GitHub. You can also get the 'latest' binary under *Binaries* folder in source tree, the binary file under that path should be up-to-date with latest commit.
 
-If you have security concerns or want to do changes to SLM, there is completely no extra needing anything else than [Visual Studio](https://www.visualstudio.com/tr/vs/visual-studio-2017-rc/) *(which is mandatory for C#)*. As soon as you get VS, you can start working on SLM!
+If you have security concerns or want to do changes to SLM, there is completely no extra needing anything else than [Visual Studio](https://www.visualstudio.com/tr/vs/visual-studio-2017-rc/) *(or any other C# compiler)*. As soon as you get VS, you can start working on SLM!
 
 ### Do i have to pay for SLM?
 Nope, not at all. *(Donations are welcome though)* SLM is completely free and even better; completely open-source, licensed with [MIT license](https://en.wikipedia.org/wiki/MIT_License). Nothing but love is needed for SLM.
