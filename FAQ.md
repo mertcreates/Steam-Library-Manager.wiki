@@ -18,4 +18,4 @@ Nope, not at all. *(Donations are welcome though)* SLM is completely free and ev
 Yes *(but it shouldn't!)*, SLM might give hiccups at some point. If you contact with me or drop an Issue on GitHub, it should be fixed asap.
 Luckily Task Manager *(which is used to move apps between libraries)* is running on a different thread. If any kind of exception happens during app movement, your old files won't be removed no matter what you've picked as option. Unlike [*Humans*](http://www.imdb.com/title/tt4122068/) or [*Westworld*](http://www.imdb.com/title/tt0475784/), SLM ***does not*** have any kind of AI to take control over and remove your files.
 
-Short of it no matter what your files should be safe. Just contact me out *(highly appreciated)* with the exception you have received and should be fixed asap!
+Tldr: no matter what your files should be safe. Just contact me out *(highly appreciated)* with the exception you have received and should be fixed asap!
