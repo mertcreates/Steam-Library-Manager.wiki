@@ -17,6 +17,7 @@
 - [rbuskirk](https://github.com/rbuskirk)
 - [RemiGC](https://github.com/RemiGC)
   - So i know the existence of Path.Combine!
+- [tiger.uppercut](https://steamcommunity.com/id/tuppercut)
 - [WalrusInAnus](https://github.com/WalrusInAnus)
     - Fixed a crash happens on startup
 - [white_ghost](https://steamcommunity.com/profiles/76561197991469081)
