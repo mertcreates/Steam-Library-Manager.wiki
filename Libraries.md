@@ -9,3 +9,4 @@ Starting from v1.5, SLM will have these resources pre-compiled to help with deve
 * [FileCopyLib](https://www.nuget.org/packages/FileCopyLib/)
 * [AutoUpdater.NET](https://github.com/ravibpatel/AutoUpdater.NET)
 * [Gu.Localization](https://github.com/GuOrg/Gu.Localization)
+* [Resource.Embedder](https://github.com/MarcStan/Resource.Embedder)
