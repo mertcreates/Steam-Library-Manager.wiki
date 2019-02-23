@@ -7,7 +7,7 @@ Getting Started
 
 Understanding SLM
 * [[Understanding Folder Structure|UnderstandingFolders]]
-* [[Resources used in SLM|Resources]]
+* [[Libraries used in SLM|Libraries]]
 
 FAQ
 * [[What is SLM used for?|FAQ#what-is-slm-used-for]]
