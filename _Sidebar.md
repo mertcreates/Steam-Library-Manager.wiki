@@ -21,5 +21,5 @@ General
 * [[Credits]]
 * [[Discord group|https://discordapp.com/invite/Rwvs9Ng]]
 * [[License]]
-* [[Donations (Paypal & Patreon)|Donations]]
+* [[Donations|Donations]]
 * [[Contact]]
