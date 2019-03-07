@@ -6,7 +6,7 @@ Getting Started
 * [[How to create SLM library|How to create SLM library]]
 
 Understanding SLM
-* [Library Cleaner]
+* [[Library Cleaner]]
 * [[Understanding Folder Structure|UnderstandingFolders]]
 * [[Libraries used in SLM|Libraries]]
 
