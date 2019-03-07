@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/RevoLand/Steam-Library-Manager/master/Extras/Screenshots/Wiki/LibraryCleaner.PNG)
+![](https://raw.githubusercontent.com/RevoLand/Steam-Library-Manager/master/Extras/Screenshots/LibraryCleanerTab.png)
 
 **Library Cleaner** in SLM is used to detect orphaned files and folders within your Steam libraries. 
 
