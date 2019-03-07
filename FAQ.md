@@ -2,9 +2,9 @@
 SLM is a tool created to help you with managing Steam libraries. SLM lets you easily copy, move or backup your games between Steam and SLM (backup) libraries.
 
 ### What SLM can do for me?
-Main reason for SLM coded is moving your apps between libraries. SLM also moves partial downloads *(/downloading/ folder)* and workshop files for you. You can queue up the apps you want to move and leave it alone. You won't be bothered unless you have asked to, or tasks are done. You can also compress apps instead of moving to save some space, no special compress method used. Can be easily reached and edited without SLM.
+Main reason for SLM to be coded is moving your apps between libraries. SLM also moves partial downloads *(/downloading/ folder)* and workshop files for you. You can queue up the apps you want to move and leave it alone. You won't be bothered unless you have asked to, or tasks are done. You can also compress apps instead of moving to save some space, no special compress method used. Can be easily reached and edited without using SLM.
 
-SLM also supports a few things in context menu of apps like '*Subscribed Workshop Items*' which takes your SteamID64 (*which is public*) from *config.vdf* and opens Subscribed Workshop Items for selected apps, sorted by last updated. Won't you need that? Just simply remove or deactivate it from Settings tab, it won't bother you anymore in context menu.
+SLM also supports a few things in context menu of apps like '*Subscribed Workshop Items*' which takes your SteamID64 (*which is public*) from *config.vdf* and opens Subscribed Workshop Items for selected apps, sorted by last updated. 
 
 ### Where can i get SLM from? Do i have to compile it myself?
 You can get the compiled binaries under [*releases*](https://github.com/RevoLand/Steam-Library-Manager/releases) section of GitHub. You can also get the 'latest' binary under *Binaries* folder in source tree, the binary file under that path should be up-to-date with latest commit.
