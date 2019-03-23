@@ -9,4 +9,4 @@ As a thank you, all donors will be added to the list unless you specify otherwis
 
 _Starting with v1.5.0.16, supporter list will be included in SLM itself._
 
-_The list is ordered by donation date._
+_The list is ordered by date of donation._
