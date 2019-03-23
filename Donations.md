@@ -5,6 +5,7 @@ As a thank you, all donors will be added to the list unless you specify otherwis
 # Supporters
 
 - Mike Burkart
+- Marisa Smith
 
 _Starting with v1.5.0.16, supporter list will be included in SLM itself._
 
