@@ -4,6 +4,7 @@ As a thank you, all donors will be added to the list unless you specify otherwis
 
 # Supporters
 
+- Ken Tittle (Patreon)
 - Mike Burkart
 - Marisa Smith
 
