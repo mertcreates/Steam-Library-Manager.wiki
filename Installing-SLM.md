@@ -2,6 +2,6 @@
 Head to [/releases/](https://github.com/RevoLand/Steam-Library-Manager/releases) section of GitHub and download the latest pre-compiled binary file attached.
 
 ### Prerequisites
-[.Net Framework 4.5](https://www.microsoft.com/download/details.aspx?id=30653) is required to use SLM.
+[.Net Framework 4.6.2](https://www.microsoft.com/en-us/download/details.aspx?id=53345) is required to use SLM.
 
 That's all. You can start using SLM. Check out [[Using SLM]] to learn more details and tips about SLM.
