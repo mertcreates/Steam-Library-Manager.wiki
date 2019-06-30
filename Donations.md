@@ -1,6 +1,18 @@
-You can use [PayPal](https://paypal.me/steamlibrarymanager) and [Patreon](https://www.patreon.com/revoland) for your donations.
-
 As a thank you, all donors will be added to the list unless you specify otherwise :)
+
+# Donation Methods
+
+## [PayPal](https://paypal.me/steamlibrarymanager)
+## [Patreon](https://www.patreon.com/revoland)
+## Bank Transfer
+>
+> Account Holder: **Mert Ercan**
+>
+> IBAN: **DE25 7001 1110 6052 8584 94**
+>
+> Bank code (SWIFT / BIC): DEKTDE7GXXX
+>
+> Address: Handelsbank Elsenheimer Str. 41 München 80687 Germany
 
 # Supporters
 
