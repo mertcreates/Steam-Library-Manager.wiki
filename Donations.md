@@ -13,7 +13,7 @@ As a thank you, all donors will be added to the list unless you specify otherwis
 > Bank code (SWIFT / BIC): DEKTDE7GXXX
 >
 > Address: Handelsbank Elsenheimer Str. 41 München 80687 Germany
-## Amazon Affialite Links
+## Amazon affiliate Links
 - [Amazon.com](https://amzn.to/2Xn7vHN)
 - [Amazon.de](https://amzn.to/2Ji5hQb)
 - [Amazon.fr](https://amzn.to/2Ji5t1R)
