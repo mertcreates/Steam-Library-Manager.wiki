@@ -4,6 +4,12 @@ As a thank you, all donors will be added to the list unless you specify otherwis
 
 ## [PayPal](https://paypal.me/steamlibrarymanager)
 ## [Patreon](https://www.patreon.com/revoland)
+## Amazon affiliate Links
+- [Amazon.com](https://amzn.to/2Xn7vHN)
+- [Amazon.de](https://amzn.to/2Ji5hQb)
+- [Amazon.fr](https://amzn.to/2Ji5t1R)
+- [Amazon.es](https://amzn.to/2LDNANZ)
+- [Amazon.it](https://amzn.to/2J1opD8)
 ## Bank Transfer
 >
 > Account Holder: **Mert Ercan**
@@ -13,12 +19,6 @@ As a thank you, all donors will be added to the list unless you specify otherwis
 > Bank code (SWIFT / BIC): DEKTDE7GXXX
 >
 > Address: Handelsbank Elsenheimer Str. 41 München 80687 Germany
-## Amazon affiliate Links
-- [Amazon.com](https://amzn.to/2Xn7vHN)
-- [Amazon.de](https://amzn.to/2Ji5hQb)
-- [Amazon.fr](https://amzn.to/2Ji5t1R)
-- [Amazon.es](https://amzn.to/2LDNANZ)
-- [Amazon.it](https://amzn.to/2J1opD8)
 
 # Supporters
 
