@@ -22,4 +22,3 @@ General
 * [[Discord group|https://discordapp.com/invite/Rwvs9Ng]]
 * [[License]]
 * [[Donations|Donations]]
-* [[Contact]]
