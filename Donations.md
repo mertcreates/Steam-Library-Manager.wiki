@@ -10,7 +10,7 @@ As a thank you, all donors will be added to the list unless you specify otherwis
 - [Amazon.fr](https://amzn.to/2Ji5t1R)
 - [Amazon.es](https://amzn.to/2LDNANZ)
 - [Amazon.it](https://amzn.to/2J1opD8)
-## Bank Transfer
+## Bank Transfer (EUR)
 >
 > Account Holder: **Mert Ercan**
 >
