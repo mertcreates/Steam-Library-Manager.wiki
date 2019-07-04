@@ -20,5 +20,5 @@ FAQ
 General
 * [[Credits]]
 * [[Discord group|https://discordapp.com/invite/Rwvs9Ng]]
-* [[License]]
+* [[License|https://github.com/RevoLand/Steam-Library-Manager/blob/master/LICENSE]]
 * [[Donations|Donations]]
