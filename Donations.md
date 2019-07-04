@@ -3,7 +3,7 @@ As a thank you, all donors will be added to the list unless you specify otherwis
 # Donation Methods
 
 ## [PayPal](https://paypal.me/steamlibrarymanager)
-## [Patreon](https://www.patreon.com/revoland)
+## [Patreon](https://www.patreon.com/SteamLibraryManager)
 ## Amazon affiliate Links
 - [Amazon.com](https://amzn.to/2Xn7vHN)
 - [Amazon.de](https://amzn.to/2Ji5hQb)
