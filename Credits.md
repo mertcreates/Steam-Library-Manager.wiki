@@ -14,6 +14,8 @@
   - Fixed a very crucial bug with Task Manager thanks to him.
 - [MageMaster](https://steamcommunity.com/profiles/76561197998719155)
   - No more disappearing tiles!
+- Pastafarian
+  - Compact tasks related crucial bug
 - [rbuskirk](https://github.com/rbuskirk)
 - [RemiGC](https://github.com/RemiGC)
   - So i know the existence of Path.Combine!
