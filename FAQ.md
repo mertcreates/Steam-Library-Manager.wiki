@@ -1,3 +1,5 @@
+> **_This page hasn't been updated for centuries, you can help me by editing/improving the wiki!_**
+
 ### What is SLM used for?
 SLM is a tool created to help you with managing Steam libraries. SLM lets you easily copy, move or backup your games between Steam and SLM (backup) libraries.
 
