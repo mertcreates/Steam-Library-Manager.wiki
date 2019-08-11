@@ -9,3 +9,4 @@ Starting from v1.5, SLM will have these resources pre-compiled to help with deve
 * [Gu.Localization](https://github.com/GuOrg/Gu.Localization)
 * [Resource.Embedder](https://github.com/MarcStan/Resource.Embedder)
 * [CliWrap](https://github.com/Tyrrrz/CliWrap)
+* [mvvm-wizard](https://github.com/lezhkin11/mvvm-wizard)
