@@ -10,7 +10,7 @@ Understanding SLM
 * [[Understanding Folder Structure|UnderstandingFolders]]
 * [[Libraries used in SLM|Libraries]]
 
-FAQ
+[[FAQ]]
 * [[Why? Isn't X's purpose to manage it's own content?|FAQ#why-isnt-xs-purpose-to-manage-its-own-content]]
 * [[There's already programs out there to move Steam games ... am I missing something?|FAQ#theres-already-programs-out-there-to-move-steam-games-like-steamtool-and-steammover-the-rest-seems-a-pointless-clone-of-what-steam-itself-does-am-i-missing-something]]
 * [[Will this delete my unused Steam files?|FAQ#will-this-delete-my-unused-steam-files]]
