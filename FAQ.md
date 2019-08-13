@@ -1,23 +1,37 @@
-> **_This page hasn't been updated for centuries, you can help me by editing/improving the wiki!_**
+> **_This page has been updated on 13.08.2019_**
 
-### What is SLM used for?
-SLM is a tool created to help you with managing Steam libraries. SLM lets you easily copy, move or backup your games between Steam and SLM (backup) libraries.
+### Why? Isn't X's purpose to manage it's own content?
+Definitely it is! However, don't you find [_this_](https://dl.dropboxusercontent.com/s/lbo4bzd8ptjzmgt/13-Tuesday-ip47OP3I1049.gif) easier to use and maintain than what X offers? SLM's use case can be extended and not limited to these:
 
-### What SLM can do for me?
-Main reason for SLM to be coded is moving your apps between libraries. SLM also moves partial downloads *(/downloading/ folder)* and workshop files for you. You can queue up the apps you want to move and leave it alone. You won't be bothered unless you have asked to, or tasks are done. You can also compress apps instead of moving to save some space, no special compress method used. Can be easily reached and edited without using SLM.
+- Game related files inside Workshop and Downloading folder are also processed
+- Have apps auto-installed after movement, without needing of file validation
+- Take and maintain backups, compress them without a special method to save some space
+- _(Windows 10 only)_ Compress games with Windows' [compact](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/compact) function
+- Library Cleaner that lists headless folders, headless acf files and duplicate game installations with ability to ignore items
 
-SLM also supports a few things in context menu of apps like '*Subscribed Workshop Items*' which takes your SteamID64 (*which is public*) from *config.vdf* and opens Subscribed Workshop Items for selected apps, sorted by last updated. 
+### There's already programs out there to move Steam games like SteamTool and SteamMover, the rest seems a pointless clone of what Steam itself does. Am I missing something?
+Both mentioned programs are uses [junction points](https://en.wikipedia.org/wiki/NTFS_junction_point) while SLM is moving the files itself as Steam does supports having more than one library for years. They are REALLY outdated now. Also their sources are not public.
+> the rest seems a pointless clone of what Steam itself does
 
-### Where can i get SLM from? Do i have to compile it myself?
-You can get the compiled binaries under [*releases*](https://github.com/RevoLand/Steam-Library-Manager/releases) section of GitHub. You can also get the 'latest' binary under *Binaries* folder in source tree, the binary file under that path should be up-to-date with latest commit.
+Steam Library Manager is the first program to support Steam's built-in multi library system. SLM's first public release goes back to _[5 Apr 2015](https://github.com/RevoLand/Steam-Library-Manager/commit/c4c5f5ec5bfbea34247a66171b103a956d072092)_ and Steam gained the ability to move games almost [2 years after SLM's first release!](https://lifehacker.com/steam-quietly-adds-the-ability-to-move-game-install-fol-1791417549)
 
-If you have security concerns or want to do changes to SLM, there is completely no extra needing anything else than [Visual Studio](https://www.visualstudio.com/tr/vs/visual-studio-2017-rc/) *(or any other C# compiler)*. As soon as you get VS, you can start working on SLM!
+### Will this delete my unused Steam files?
+It will list detected files and you can delete, move or ignore them. See the [[Library Cleaner]] page or feel free to contact me.
 
-### Do i have to pay for SLM?
-Nope, not at all. *(Donations are welcome though)* SLM is completely free and even better; completely open-source, licensed with [MIT license](https://en.wikipedia.org/wiki/MIT_License). Nothing but love is needed for SLM.
+### Can't you just cut and paste? Steam should recognize it.
+You can. Here is what you should do:
 
-### Can SLM contain a bug?
-Yes *(but it shouldn't!)*, SLM might give hiccups at some point. If you contact with me or drop an Issue on GitHub, it should be fixed asap.
-Luckily Task Manager *(which is used to move apps between libraries)* is running on a different thread. If any kind of exception happens during app movement, your old files won't be removed no matter what you've picked as option. Unlike [*Humans*](http://www.imdb.com/title/tt4122068/) or [*Westworld*](http://www.imdb.com/title/tt0475784/), SLM ***does not*** have any kind of AI to take control over and remove your files.
+- Copy files inside *'/SteamApps/common/GameName/'* folder
+- Copy *'appmanifest_GameId.acf'* file inside *'/SteamApps/'* folder if you don't want to wait for the validation *-aka recognition-* process
+- *(If there is any)* Copy *'state_GameId_?ManifestId?.patch'* files and *'/GameId/'* folder inside *'/SteamApps/downloading/'* folder.
+- *(If there is any)* Copy *'appworkshop_AppId.acf'* file inside *'/SteamApps/workshop/'* folder and *'/SteamApps/workshop/content/AppId/'* folder.
+- Restart Steam
 
-Tldr: no matter what your files should be safe. Just contact me out *(highly appreciated)* with the exception you have received and should be fixed asap!
+### Can i move games w/o needing to make Steam find the files again, so after i move it i can just press play?
+Yes! SLM moves the game's appmanifest file too. Simply restart Steam after moving it and you are good to play.
+
+### Can you move multiple games at once?
+You can select and task multiple games at once.
+
+### Another questions?
+You can join our [[Discord group|https://discordapp.com/invite/Rwvs9Ng]] for all of your SLM related questions. You can also use the Github to leave your bug reports, ideas or feature requests. Thank you for using SLM!
