@@ -11,11 +11,13 @@ Understanding SLM
 * [[Libraries used in SLM|Libraries]]
 
 FAQ
-* [[What is SLM used for?|FAQ#what-is-slm-used-for]]
-* [[What SLM can do for me?|FAQ#what-slm-can-do-for-me]]
-* [[Where can i get SLM from?|FAQ#where-can-i-get-slm-from-do-i-have-to-compile-it-myself]]
-* [[Do i have to pay for SLM?|FAQ#do-i-have-to-pay-for-slm]]
-* [[Can SLM contain a bug?|FAQ#can-slm-contain-a-bug]]
+* [[Why? Isn't X's purpose to manage it's own content?|FAQ#why-isnt-xs-purpose-to-manage-its-own-content]]
+* [[There's already programs out there to move Steam games ... am I missing something?|FAQ#theres-already-programs-out-there-to-move-steam-games-like-steamtool-and-steammover-the-rest-seems-a-pointless-clone-of-what-steam-itself-does-am-i-missing-something]]
+* [[Will this delete my unused Steam files?|FAQ#will-this-delete-my-unused-steam-files]]
+* [[Can't you just cut and paste? Steam should recognize it.|FAQ#cant-you-just-cut-and-paste-steam-should-recognize-it]]
+* [[Can i move games w/o needing to make Steam find the files again?|FAQ#can-i-move-games-wo-needing-to-make-steam-find-the-files-again-so-after-i-move-it-i-can-just-press-play]]
+* [[Can you move multiple games at once?|FAQ#can-you-move-multiple-games-at-once]]
+* [[Another question?|FAQ#another-question]]
 
 General
 * [[Discord group|https://discordapp.com/invite/Rwvs9Ng]]
