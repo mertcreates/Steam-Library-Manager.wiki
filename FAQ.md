@@ -33,5 +33,5 @@ Yes! SLM moves the game's appmanifest file too. Simply restart Steam after movin
 ### Can you move multiple games at once?
 You can select and task multiple games at once.
 
-### Another questions?
+### Another question?
 You can join our [[Discord group|https://discordapp.com/invite/Rwvs9Ng]] for all of your SLM related questions. You can also use the Github to leave your bug reports, ideas or feature requests. Thank you for using SLM!
