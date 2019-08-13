@@ -18,7 +18,5 @@ FAQ
 * [[Can SLM contain a bug?|FAQ#can-slm-contain-a-bug]]
 
 General
-* [[Credits]]
 * [[Discord group|https://discordapp.com/invite/Rwvs9Ng]]
-* [[License|https://github.com/RevoLand/Steam-Library-Manager/blob/master/LICENSE]]
 * [[Donations|Donations]]
