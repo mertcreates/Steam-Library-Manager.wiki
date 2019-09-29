@@ -28,6 +28,7 @@ As a thank you, all donors will be added to the list unless you specify otherwis
 - DigitalBirdie
 - Hotobu
 - Carlo Bensi
+- Robin Løkkemo
 
 _Starting with v1.5.1, supporter list will be included in SLM itself._
 
