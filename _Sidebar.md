@@ -18,7 +18,3 @@ Understanding SLM
 * [[Can i move games w/o needing to make Steam find the files again?|FAQ#can-i-move-games-wo-needing-to-make-steam-find-the-files-again-so-after-i-move-it-i-can-just-press-play]]
 * [[Can you move multiple games at once?|FAQ#can-you-move-multiple-games-at-once]]
 * [[Another question?|FAQ#another-question]]
-
-General
-* [[Discord group|https://discordapp.com/invite/Rwvs9Ng]]
-* [[Donations|Donations]]
